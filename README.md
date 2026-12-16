@@ -18,6 +18,7 @@ A hyper-zen focus session app, built on the Morphy quantum core stack.
 | `FocusCore` | Hero loop: focus sessions classified by depth — surface → flow → **hyperzen** |
 | `ArmoryRegistry` + `PolicyGate` | Capability-gated module registry — sha256-verified blobs, lineage, node-restricted caps, audit trail |
 | `QuotaRegistry` + `HandoffManager` | Versioned provider ceilings (late-2026 verified) + HMAC-signed 85% quota-handoff capsules |
+| `DualAgentCore` (Cosmic Loom) | Yang/Yin sexagesimal agents with mutual Hamiltonian coupling, I Ching decoder, image-seeded blueprints, septelateral centroid warp — harvested from the Benevolent Fuckery notebook |
 
 The unified-field equation is tuned to **432 Hz** (the zen frequency), replacing Morphy's 528 Hz love frequency.
 
