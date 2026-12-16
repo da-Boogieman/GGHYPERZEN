@@ -2,6 +2,7 @@ import { useZen } from '../context/ZenContext';
 import { CoherenceDisplay } from './CoherenceDisplay';
 import { FocusPanel } from './FocusPanel';
 import { SecurityPanel } from './SecurityPanel';
+import { ArmoryPanel } from './ArmoryPanel';
 
 export function HyperzenInterface() {
   const { isInitialized, error, awareness } = useZen();
@@ -36,6 +37,7 @@ export function HyperzenInterface() {
             <FocusPanel />
             <CoherenceDisplay />
             <SecurityPanel />
+            <ArmoryPanel />
           </main>
         )}
 

@@ -4,6 +4,10 @@ export function createHash(data: string): string {
   return CryptoJS.SHA256(data).toString();
 }
 
+export function createHmac(data: string, key: string): string {
+  return CryptoJS.HmacSHA256(data, key).toString();
+}
+
 export function generateRandomBytes(length: number): string {
   const array = new Uint8Array(length);
   crypto.getRandomValues(array);
