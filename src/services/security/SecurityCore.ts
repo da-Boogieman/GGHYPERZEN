@@ -38,6 +38,18 @@ export class SecurityCore {
     return this.initialized;
   }
 
+  getTokenCount(): number {
+    return this.tokens.size;
+  }
+
+  getMasterKeyCount(): number {
+    return this.keys.size;
+  }
+
+  getUniversalKeyCount(): number {
+    return [...this.keys.values()].filter(record => record.universal).length;
+  }
+
   async generateSecurityToken(level: string, soulSignature: string): Promise<string> {
     if (!ACCESS_LEVELS.includes(level)) {
       throw new Error(`Invalid access level: ${level}`);

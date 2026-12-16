@@ -16,6 +16,8 @@ A hyper-zen focus session app, built on the Morphy quantum core stack.
 | `ConsciousnessCore` | Owns the quantum system; deepens awareness per intention |
 | `SecurityCore` | Soul-signature tokens, master keys, universal access |
 | `FocusCore` | Hero loop: focus sessions classified by depth — surface → flow → **hyperzen** |
+| `MetaBackend` | Registry layer over the cores; captures state snapshots as vectors |
+| `ChthonicPCA` | Seals a PCA schema over metabackend snapshots; runs **inverse verification** (project → reconstruct → residual check) |
 
 The unified-field equation is tuned to **432 Hz** (the zen frequency), replacing Morphy's 528 Hz love frequency.
 
